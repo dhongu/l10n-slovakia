@@ -3,5 +3,6 @@
   "summary": "City and region from the Slovak postal code",
   "edition": "community",
   "features": ["Slovak localities from GeoNames", "City and region from the PSČ", "Bulk link of existing contacts"],
-  "flag": "sk"
+  "flag": "sk",
+  "screenshot": "abstract"
 }
